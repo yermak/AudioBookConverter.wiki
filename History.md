@@ -1,6 +1,8 @@
 MP3 to iPod/iPhone Audio Book Converter
 =============
 
+<a href="http://freeipodsoftware.com/">freeipodsoftware.com</a>
+
 Author
 ---------
 Florian Fankhauser
