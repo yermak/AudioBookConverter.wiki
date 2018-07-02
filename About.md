@@ -9,7 +9,7 @@ Author of V2
 Yarick Yermak
 
 
-Author of the original version
+Author of v.0.18
 ---------
 Florian Fankhauser
 
