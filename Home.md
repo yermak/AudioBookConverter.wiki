@@ -15,7 +15,7 @@ Desciption
 * Use all available cores/processors of your PC for maximum performance.
 * Easy to use. Free. Open Source.
 
-
+--------
 About
 --------
 Audio Book Converter converts any number of MP3 files into one big M4B audiobook file, mostly known on audiobook for iPods/iPhones. The advantage of doing this is that you can make use of the advanced audio book functionality of your audiobook player.
@@ -26,12 +26,27 @@ This feature gets really valuable for audio books consisting of many small files
 
 Audio Book Converter runs on 64-bit version of Windows. There is no version for Mac or Linux yet.
 
-
+--------
 Development
 --------
 Before i wrote this program, i used MP3 to iPod Audiobook converter for many years. This solution worked fine, but was not very slow especially on 64-bit version of Windows with many processor cores. So, during X-mas break I decided to improve it a bit, by upgrading encoders to 64-bit version and found there is a lot of space for other speed improvements, a moment later I found myself missing some key features of audiobooks - artwork and chapters - while break was not yet over. And "Audio Book Converter V2" is the result. Florian Fankhauser (author of original version) has released it under the GNU General Public License in hope someone may find it useful, so I did not have much choice ;)
 
+--------------
+Major differences vs original version:
+--------------
+* Performance improved form 5 to 15x times (depending on numbers of cores), old version of Faac replaced with fresh FFMpeg.
+* Added super-fast mode of parallel encoding of MP3 files.
+* Added Artwork support, smart combination of MP3 images and all images in MP3 folders.
+* Added Chapters support, based on MP3 files.
+* Improved (both speed and quality) of mp3 decoding due to switch to ffmpeg from java based decoder.
+* Improved tags support according to MP4 specification.
+* Fixed tags encoding issues due caused by legacy MP3 problems.
+* Fixed tags encoding issues with non-latin characters.
+* Faac replaced with FFMpeg
+* Added MP4V2 to support media for m4b (due to existing issue in ffmpeg https://trac.ffmpeg.org/ticket/2798)
+* 64-bits only support.
 
+--------------------
 Enjoy it!
 --------------------
 
