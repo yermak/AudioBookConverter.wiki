@@ -5,7 +5,7 @@ The latest version 2.1.0
 
 Licence
 ---------
-GNU General Public License
+GNU General Public License, Version 2
 
 
 Author of V2
