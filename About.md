@@ -8,7 +8,7 @@ Author of V2
 ---------
 Yarick Yermak
 
----------
+
 Author of the original version
 ---------
 Florian Fankhauser
