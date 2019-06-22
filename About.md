@@ -1,7 +1,7 @@
-Audio Book Converter V2
+Audio Book Converter V3
 =============
 
-The latest version 2.1.0
+The latest version 3.2
 
 Licence
 ---------
