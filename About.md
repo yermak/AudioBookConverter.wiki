@@ -8,7 +8,7 @@ Licence
 GNU General Public License, Version 2
 
 
-Author of V2
+Author of V2-V4
 ---------
 Yarick Yermak
 
