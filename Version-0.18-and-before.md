@@ -34,3 +34,32 @@ Before i wrote this program, i used two free command line programs for this kind
 Enjoy it!
 --------------------
 
+Changelog
+
+**Version 0.12 (May 17, 2007)**
+* Initial public release.
+
+**Version 0.14 (July 10, 2007)**
+Tag editor
+* Allows you to set and edit attributes like writer, title, year or genre of the resulting output file. The ID3 tags from the first mp3 file in the list are suggested by default. You can open the tag editor by clicking on 'Show tag editor'.
+
+
+**Version 0.16 (December 26, 2007)**
+* Clear button
+* Removes all input files from the list.
+* Batch mode
+* Now you can choose to convert each mp3 file into a separate output file. You still can convert all mp3 files into one big output file.
+* Pause button
+* Now you can pause the conversation in case you need your cpu power temporarily for other things.
+* Output-filename suggestion
+* Now a filename for the outputfile will be suggested. Not very sophisticated but better than nothing.
+
+
+**Version 0.18 (February 02, 2008)**
+* Problems with wired characters in tags solved
+* Errors occured, when tags contained characters like " or ASCII 0 and so on... (Thanks Upekshapriya)
+* Options panel was enabled during conversation
+* Minor bug.
+* Estimated final output size
+* Estimated final output size is now shown instead of the actual output file size. (Thanks Ben)
+
