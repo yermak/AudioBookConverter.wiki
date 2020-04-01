@@ -7,7 +7,7 @@ Yarick Yermak
 
 Description
 ---------
-* Convert MP3 audiobooks to M4B format mostly known as iPod and iPhone audiobook format.
+* Convert MP3(wma, flac, m4a) audiobooks to M4B format mostly known as iPod and iPhone audiobook format.
 * Use your iPhone Audiobook features (bookmarks, autosave position, art-work, chapters).
 * Combine multiple MP3 files into a single file for seamless listening.
 * Create chapters for hassle-free navigation.
