@@ -1,4 +1,5 @@
 **Version 2.0**
+
 Reverse engineered the product while keeping most of original archtecture and optimised most visible bottlenecks:
 * moved away from java decoding of mp3 to ffmpeg
 * played with and then replaced faac with ffmpep
