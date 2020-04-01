@@ -1,1 +1,1 @@
-Main screen
+https://github.com/yermak/AudioBookConverter/tree/master/screenshots
