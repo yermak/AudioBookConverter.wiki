@@ -1,4 +1,4 @@
 --------
-Development
+History
 --------
 Before i wrote this program, i used MP3 to iPod Audiobook converter from freeipodsoftware.com for many years. This solution worked fine, but was very slow especially on 64-bit version of Windows with many processor cores. So, during X-mas break I decided to improve it a bit, by upgrading encoders to 64-bit version and found there is a lot of space for other speed improvements, a moment later I found myself missing some key features of audiobooks - artwork and chapters - while break was not yet over. And "Audio Book Converter V2" is the result. Florian Fankhauser (author of [Original Version](https://github.com/yermak/AudioBookConverter/wiki/History)) has released it under the GNU General Public License in hope someone may find it useful, so I did not have much choice ;)
