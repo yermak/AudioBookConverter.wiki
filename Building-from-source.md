@@ -1,0 +1,32 @@
+# Linux
+
+## Pre-requisites
+
+Install [ffpemg](https://www.ffmpeg.org/)and [mp4v2](https://code.google.com/archive/p/mp4v2/downloads)using your favorite package manager or build it from source.
+
+Install OpenJDK 14:
+* using you favorite package manager **or** 
+* download and install manually from here https://jdk.java.net/14/ **or** 
+* follow instruction here https://computingforgeeks.com/how-to-install-java-14-on-ubuntu-debian/ 
+Verify:
+`java -version`
+You should see:
+> openjdk version "14.0.1" 2020-04-14
+
+Install maven:
+* using your favourite package manager or 
+* download from here https://maven.apache.org/download.cgi
+Verify:
+`mvn -V`
+You shou see:
+> Apache Maven 3.6.3 
+All versions 3.+ should work.
+
+======
+TO BE CONTINUED...
+
+
+
+
+
+
