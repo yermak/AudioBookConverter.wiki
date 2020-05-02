@@ -8,6 +8,7 @@ Install OpenJDK 14:
 * using you favorite package manager **or** 
 * download and install manually from here https://jdk.java.net/14/ **or** 
 * follow instruction here https://computingforgeeks.com/how-to-install-java-14-on-ubuntu-debian/ 
+
 Verify:
 `java -version`
 
@@ -17,6 +18,7 @@ You should see:
 Install maven:
 * using your favourite package manager **or** 
 * download from here https://maven.apache.org/download.cgi
+
 Verify:
 `mvn -V`
 
