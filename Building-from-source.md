@@ -15,7 +15,7 @@ You should see:
 > openjdk version "14.0.1" 2020-04-14
 
 Install maven:
-* using your favourite package manager or 
+* using your favourite package manager **or** 
 * download from here https://maven.apache.org/download.cgi
 Verify:
 `mvn -V`
@@ -24,6 +24,18 @@ You shou see:
 > Apache Maven 3.6.3 
 
 All versions 3.+ should work.
+
+Install JavaFX mods:
+* Downloads **mods** for your platform from here https://gluonhq.com/products/javafx/ and unpack them to some directory.
+
+## Getting source code
+* Download source code **or**
+* checkout it using git
+
+## Build
+`cd AudioBookConverter`
+`mvn package`
+
 
 ======
 TO BE CONTINUED...
