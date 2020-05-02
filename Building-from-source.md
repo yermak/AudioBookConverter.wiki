@@ -27,8 +27,10 @@ You shou see:
 
 All versions 3.+ should work.
 
-Install JavaFX mods:
-* Downloads **mods** for your platform from here https://gluonhq.com/products/javafx/ and unpack them to some directory.
+Install JavaFX:
+* Go here https://gluonhq.com/products/javafx/
+* Downloads **mods** for your platform and unpack them to some directory (i.e. javafx-mods)
+* Downloads **sdk** for your paltform and and unpack them to some directory (i.e. javafx-sdk)
 
 ## Getting source code
 * Download source code **or**
@@ -51,6 +53,12 @@ Execute `chmod +X src/main/deploy/package/linux/package.sh`
 Actual build
 `mvn package`
 
+If you have not configured your system to build deb packages, part of the build will fail - please read the manual for jpackager in OpenJDK 14.
+However, to run a program you could copy jar files file from target directory, it will be called audiobookconverter-[VERSION]-jar-with-depencies to where you would like to keep audiobookconverter.
+create shell script > abc.sh
+`java --module-path "[PATH-TO-JAVAFX-SDK]\lib" --add-modules javafx.controls,javafx.fxml,javafx.media,javafx.base,javafx.swing,javafx.graphics -jar audiobookconverter-[VERSION]-jar-with-dependencies.jar `
+
+`chmod +x abc.sh`
 
 
 ***
