@@ -2,7 +2,7 @@
 
 ## Pre-requisites
 
-Install [ffpemg](https://www.ffmpeg.org/)and [mp4v2](https://code.google.com/archive/p/mp4v2/downloads)using your favorite package manager or build it from source.
+Install [ffpemg](https://www.ffmpeg.org/) and [mp4v2](https://code.google.com/archive/p/mp4v2/downloads) using your favorite package manager or build it from source.
 
 Install OpenJDK 14:
 * using you favorite package manager **or** 
