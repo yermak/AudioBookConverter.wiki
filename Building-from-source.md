@@ -35,6 +35,10 @@ Install JavaFX mods:
 ## Build
 `cd AudioBookConverter`
 
+This is temporary step until ffmpeg-wrapper does not release version containing my patch (alterntatively you could build https://github.com/bramp/ffmpeg-cli-wrapper from source - master branch and install it)
+`mvn org.apache.maven.plugins:maven-install-plugin:2.5.2:install-file -Dfile=lib/ffmpeg-0.6.3-SNAPSHOT.jar`
+
+Actual build
 `mvn package`
 
 
