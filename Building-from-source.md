@@ -10,6 +10,7 @@ Install OpenJDK 14:
 * follow instruction here https://computingforgeeks.com/how-to-install-java-14-on-ubuntu-debian/ 
 Verify:
 `java -version`
+
 You should see:
 > openjdk version "14.0.1" 2020-04-14
 
@@ -18,8 +19,10 @@ Install maven:
 * download from here https://maven.apache.org/download.cgi
 Verify:
 `mvn -V`
+
 You shou see:
 > Apache Maven 3.6.3 
+
 All versions 3.+ should work.
 
 ======
