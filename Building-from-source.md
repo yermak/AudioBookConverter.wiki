@@ -30,7 +30,7 @@ Install JavaFX mods:
 
 ## Getting source code
 * Download source code **or**
-* checkout it using git
+* checkout it using git `git clone https://github.com/yermak/AudioBookConverter.git`
 
 ## Build
 `cd AudioBookConverter`
