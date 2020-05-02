@@ -56,6 +56,7 @@ Actual build
 If you have not configured your system to build deb packages, part of the build will fail - please read the manual for jpackager in OpenJDK 14.
 However, to run a program you could copy jar files file from target directory, it will be called audiobookconverter-[VERSION]-jar-with-depencies to where you would like to keep audiobookconverter.
 create shell script > abc.sh
+
 `java --module-path "[PATH-TO-JAVAFX-SDK]\lib" --add-modules javafx.controls,javafx.fxml,javafx.media,javafx.base,javafx.swing,javafx.graphics -jar audiobookconverter-[VERSION]-jar-with-dependencies.jar `
 
 `chmod +x abc.sh`
