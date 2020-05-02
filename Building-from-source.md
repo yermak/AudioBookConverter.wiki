@@ -39,6 +39,13 @@ This is temporary step until ffmpeg-wrapper does not release version containing 
 
 `mvn org.apache.maven.plugins:maven-install-plugin:2.5.2:install-file -Dfile=lib/ffmpeg-0.6.3-SNAPSHOT.jar`
 
+
+Edit pom.xml
+find the line <javafx.mods>DIRECTORY</javafx.mods> in Linux section (very end of the file) and set path to unpacked javafx mods your downloaded earlier.
+find the line <java.home>DIRECTORY</java.home> in Linux section (very end of the file ) and set path to location where you installed OpenJDK 14
+
+Execute `chmod +X src/main/deploy/package/linux/package.sh`
+
 Actual build
 `mvn package`
 
