@@ -4,7 +4,7 @@ Download and run one of the installers:
 * AudioBookConverter All Users - program will be installed for all users (elevated privileges are required)
 * AudioBookConverter Portable - this is just self extracting archive with program (Does not require installation)
 * [Chocolaty](https://chocolatey.org/):
-`choco install AudioBookConverter`
+`choco install AudioBookConverter` (Due to long chocolaty review process, new versions will appear with delay)
 
 # MacOS X:
 Note: For MacOS you may need to change your security settings as this build is not signed. 
