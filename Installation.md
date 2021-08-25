@@ -21,6 +21,8 @@ Before installing on MacOS X you need to do following actions:
 4. Download application and install it as usual.
 
 # Debian/Ubuntu: 
+
+Ubuntu 18 and earlier
 Install ffmpeg and mp4v2-utils:
 
 `sudo apt-get install ffmpeg mp4v2-utils`
@@ -28,3 +30,6 @@ Install ffmpeg and mp4v2-utils:
 Download package and run:
 
 `dpkg -i AudioBookConverter-xxx.deb`
+
+Ubuntu 20 and later
+Please download static build and install it manually. Ubuntu 20 stopped support of mp4v2 package due to unsupported dependency. So, current approach for later versions of ubuntu and other recent linux distribtion to use static build
