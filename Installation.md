@@ -18,7 +18,15 @@ Before installing on MacOS X you need to do following actions:
 `brew install ffmpeg`
 3. Install Mp4v2
 `brew install mp4v2`
-4. Download application and install it as usual.
+4. Download application and install it.
+5. On latest version of MacOS due to changed security process, you may need to run this application from console and grant console security permissions.
+If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following
+Open termainal
+use exactly 
+`cd /Application/ConverterApplication`
+`./Contents/MacOS/ConverterApplication`
+Your MacOS could ask you for permission and you need to grant them.
+
 
 # Debian/Ubuntu: 
 
