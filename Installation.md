@@ -23,8 +23,8 @@ Before installing on MacOS X you need to do following actions:
 If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following
 Open termainal
 use exactly 
-`cd /Application/ConverterApplication`
-`./Contents/MacOS/ConverterApplication`
+`cd /Application/AudiobookConverter`
+`./Contents/MacOS/AudiobookConverter`
 Your MacOS could ask you for permission and you need to grant them.
 
 
