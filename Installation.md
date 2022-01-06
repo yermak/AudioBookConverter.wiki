@@ -10,6 +10,7 @@ Download and run one of the installers:
 Note: For MacOS you may need to change your security settings as this build is not signed. 
 
 Before installing on MacOS X you need to do following actions:
+0. You no longer need to install home brew and components from it, they are now embedded into the build.
 
 1. Download application and install it to Applications
 
