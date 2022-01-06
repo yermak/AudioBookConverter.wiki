@@ -18,7 +18,7 @@ Before installing on MacOS X you need to do following actions:
 3. Open Terminal 
 enter commands 
 
-`cd /Application/AudiobookConverter`
+`cd /Applications/AudiobookConverter`
 
 `./Contents/MacOS/AudiobookConverter`
 
