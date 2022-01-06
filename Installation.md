@@ -13,9 +13,9 @@ Before installing on MacOS X you need to do following actions:
 
 1. Download application and install it to Applications
 
-_On latest version of MacOS due to changed security process, you may need to run this application from console and grant console security permissions. If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following. _
+2. On latest version of MacOS due to changed security process, you may need to run this application from console and grant console security permissions. If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following. 
 
-2. Open Terminal 
+3. Open Terminal 
 enter commands 
 
 `cd /Application/AudiobookConverter`
