@@ -11,20 +11,17 @@ Note: For MacOS you may need to change your security settings as this build is n
 
 Before installing on MacOS X you need to do following actions:
 
-0. Open Terminal
-1. Install Homebrew by running command
-`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
-2. Install Ffmpeg
-`brew install ffmpeg`
-3. Install Mp4v2
-`brew install mp4v2`
-4. Download application and install it.
-5. On latest version of MacOS due to changed security process, you may need to run this application from console and grant console security permissions.
-If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following
-Open termainal
-use exactly 
+1. Download application and install it to Applications
+
+_On latest version of MacOS due to changed security process, you may need to run this application from console and grant console security permissions. If MacOS tells you that application is broken and needs to be moved into bin, cancel this and do the following. _
+
+2. Open Terminal 
+enter commands 
+
 `cd /Application/AudiobookConverter`
+
 `./Contents/MacOS/AudiobookConverter`
+
 Your MacOS could ask you for permission and you need to grant them.
 
 
